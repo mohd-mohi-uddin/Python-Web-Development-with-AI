@@ -117,3 +117,38 @@ print(s3^s4)
 #intersection_update
 print(s3.intersection_update(s4))
 print(s3)
+
+'''updates will save the resultant value in the s3
+same for difference_update and symmetric_difference_update'''
+
+
+
+#Superset
+a = {1,2,3,4,5,6,7,8,9,0}
+b = {1,2,3,4,5}
+print(a.issuperset(b))
+
+
+#subset
+print(b.issubset(a))
+
+
+'''there is also disjoint which is used to find unsimilar vlaues in the set. if the set has no similar values then we say the set is disjoint.
+'''
+
+
+#frozen set
+s1 = frozenset({1,2,3,4,5})
+'''it is a set having unique elements and its immutable'''
+
+
+#set comprehension
+
+sety = {x for x in range(10) if x % 2 == 0}
+print(sety)
+
+
+
+
+
+
