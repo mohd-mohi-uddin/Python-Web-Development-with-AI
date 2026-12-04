@@ -44,6 +44,7 @@ with open("students.csv","w",newline="") as f:
     csv_writer.writerows(students)
 
 with open("students.csv","r") as f:
-    contents = f.read()
-    for i in contents:
-        print(i,end="")
+    contents = csv.reader(f)
+    print(contents.read())
+
+#json
